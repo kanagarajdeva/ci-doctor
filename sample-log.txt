@@ -1,0 +1,9 @@
+PASS test/auth.test.js
+FAIL test/payment.test.js
+PASS test/user.test.js
+FAIL test/payment.test.js
+FAIL test/payment.test.js
+PASS test/auth.test.js
+FAIL test/payment.test.js
+PASS test/db.test.js
+FAIL test/user.test.js

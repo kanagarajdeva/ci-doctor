@@ -1,0 +1,20 @@
+{
+  "name": "ci-doctor",
+  "version": "0.1.0",
+  "description": "A CLI tool to detect flaky tests in your CI pipelines.",
+  "main": "index.js",
+  "bin": {
+    "ci-doctor": "./index.js"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": [
+    "ci",
+    "testing",
+    "flaky",
+    "cli"
+  ],
+  "author": "Deepasri Kanagaraj",
+  "license": "MIT"
+}
