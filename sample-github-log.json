@@ -1,0 +1,11 @@
+[
+  { "file": "test/auth.test.js", "status": "PASS" },
+  { "file": "test/payment.test.js", "status": "FAIL" },
+  { "file": "test/user.test.js", "status": "PASS" },
+  { "file": "test/payment.test.js", "status": "FAIL" },
+  { "file": "test/payment.test.js", "status": "FAIL" },
+  { "file": "test/auth.test.js", "status": "PASS" },
+  { "file": "test/payment.test.js", "status": "FAIL" },
+  { "file": "test/db.test.js", "status": "PASS" },
+  { "file": "test/user.test.js", "status": "FAIL" }
+]
