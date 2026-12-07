@@ -6,6 +6,10 @@
   "bin": {
     "ci-doctor": "./index.js"
   },
+  "files": [
+    "index.js",
+    "parser.js"
+  ],
   "scripts": {
     "test": "vitest run"
   },
