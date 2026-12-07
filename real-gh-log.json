@@ -1,0 +1,30 @@
+{
+  "workflow_runs": [
+    {
+      "id": 101,
+      "name": "Node.js CI",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "build (18.x)",
+          "steps": [
+            { "name": "Run tests", "conclusion": "success", "output": "PASS test/auth.test.js\nPASS test/user.test.js" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Node.js CI",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "build (18.x)",
+          "steps": [
+            { "name": "Run tests", "conclusion": "failure", "output": "PASS test/auth.test.js\nFAIL test/user.test.js" }
+          ]
+        }
+      ]
+    }
+  ]
+}
